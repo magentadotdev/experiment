@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131b">
+  <title>Trixie Remote Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">T</span><span>TRIXIE <b>REMOTE LAB</b></span></a>
+    <span class="status"><i></i> PUBLIC QUEUE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">DEBIAN 13 · EXPERIMENTAL CONTROL PANEL</p>
+      <h1>A window into<br><span>the Linux lab.</span></h1>
+      <p class="intro">Send a request to the lab and track its status here. Requests are GitHub issues and are publicly visible.</p>
+      <a class="primary" id="new-request" href="https://github.com/magentadotdev/experiment/issues/new" target="_blank" rel="noopener">＋ Create a request <span>↗</span></a>
+    </section>
+    <section class="panel">
+      <div class="panel-heading">
+        <div><p class="eyebrow">INBOX</p><h2>Request queue</h2></div>
+        <button id="refresh" class="secondary" type="button">↻ Refresh</button>
+      </div>
+      <div id="queue" class="queue" aria-live="polite"><p class="muted">Loading requests…</p></div>
+      <p class="footnote">This page only displays and submits text requests. It does not provide a live terminal or execute commands on the host.</p>
+    </section>
+    <section class="notice"><b>Privacy note</b><p>This repository and its issue queue are public. Do not submit passwords, access tokens, personal information, or anything confidential.</p></section>
+  </main>
+  <footer>TRIXIE REMOTE LAB <span>·</span> COMMUNITY EXPERIMENT</footer>
+</body>
+</html>
